@@ -1,0 +1,35 @@
+
+{
+    "sidebar": {
+        "dashboard": "仪表板",
+        "my-info": "我的信息",
+        "my-card": "我的卡片",
+        "time": "时间管理",
+        "requests": "请假申请",
+        "projects": "项目",
+        "tasks": "任务",
+        "documents": "云端硬盘",
+        "imputations": "我的条目",
+        "classeur": "我的文件夹",
+        "assignment": "分配管理",
+        "personnel": "人事",
+        "reports": "报告",
+        "settings": "设置",
+        "drive": "云端硬盘",
+        "absence-rate": "缺勤率",
+        "messagerie": "即时通讯"
+    },
+    "settings": {
+        "preferences": "偏好",
+        "preferences_desc": "自定义应用程序的外观和行为。",
+        "language": "语言",
+        "language_desc": "更改界面语言。",
+        "select_language": "选择一种语言",
+        "french": "Français",
+        "english": "English",
+        "spanish": "Español",
+        "chinese": "中文",
+        "arabic": "العربية",
+        "italian": "Italiano"
+    }
+}

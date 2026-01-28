@@ -1,0 +1,35 @@
+
+{
+    "sidebar": {
+        "dashboard": "لوحة القيادة",
+        "my-info": "معلوماتي",
+        "my-card": "بطاقتي",
+        "time": "إدارة الوقت",
+        "requests": "طلب إجازة",
+        "projects": "المشاريع",
+        "tasks": "المهام",
+        "documents": "التخزين السحابي",
+        "imputations": "إدخالاتي",
+        "classeur": "ملفي",
+        "assignment": "إدارة التعيين",
+        "personnel": "شؤون الموظفين",
+        "reports": "التقارير",
+        "settings": "الإعدادات",
+        "drive": "Drive",
+        "absence-rate": "معدل الغياب",
+        "messagerie": "المراسلة"
+    },
+    "settings": {
+        "preferences": "التفضيلات",
+        "preferences_desc": "تخصيص مظهر وسلوك التطبيق.",
+        "language": "اللغة",
+        "language_desc": "تغيير لغة الواجهة.",
+        "select_language": "اختر لغة",
+        "french": "Français",
+        "english": "English",
+        "spanish": "Español",
+        "chinese": "中文",
+        "arabic": "العربية",
+        "italian": "Italiano"
+    }
+}

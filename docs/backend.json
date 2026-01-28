@@ -1,0 +1,49 @@
+
+{
+  "entities": {
+    "ClasseurDossier": {
+        "title": "ClasseurDossier",
+        "type": "object",
+        "description": "Represents a personal folder in the user's binder.",
+        "properties": {
+            "name": { "type": "string" },
+            "parentId": { "type": ["string", "null"] },
+            "ownerId": { "type": "string" },
+            "createdAt": { "type": "string", "format": "date-time" },
+            "deletedAt": { "type": "string", "format": "date-time" }
+        },
+        "required": ["name", "parentId", "ownerId", "createdAt"]
+    },
+    "ClasseurFichier": {
+        "title": "ClasseurFichier",
+        "type": "object",
+        "description": "Represents a personal file in the user's binder.",
+        "properties": {
+            "name": { "type": "string" },
+            "dossierId": { "type": ["string", "null"] },
+            "ownerId": { "type": "string" },
+            "type": { "type": "string" },
+            "size": { "type": "number" },
+            "url": { "type": "string" },
+            "createdAt": { "type": "string", "format": "date-time" },
+            "deletedAt": { "type": "string", "format": "date-time" }
+        },
+        "required": ["name", "dossierId", "ownerId", "type", "size", "url", "createdAt"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password"
+    ]
+  },
+  "firestore": {
+    "classeurDossiers/{dossierId}": {
+        "schema": { "$ref": "#/entities/ClasseurDossier" },
+        "description": "Stores personal user folders."
+    },
+    "classeurFichiers/{fichierId}": {
+        "schema": { "$ref": "#/entities/ClasseurFichier" },
+        "description": "Stores personal user files."
+    }
+  }
+}

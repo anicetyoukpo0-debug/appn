@@ -1,0 +1,35 @@
+
+{
+    "sidebar": {
+        "dashboard": "Pannello di controllo",
+        "my-info": "Le mie informazioni",
+        "my-card": "La mia scheda",
+        "time": "Gestione del tempo",
+        "requests": "Richiesta di permesso",
+        "projects": "Progetti",
+        "tasks": "Compiti",
+        "documents": "Drive",
+        "imputations": "Le mie voci",
+        "classeur": "La mia cartella",
+        "assignment": "Gestione Assegnazioni",
+        "personnel": "Personale",
+        "reports": "Rapporti",
+        "settings": "Impostazioni",
+        "drive": "Drive",
+        "absence-rate": "Tasso di Assenteismo",
+        "messagerie": "Messaggistica"
+    },
+    "settings": {
+        "preferences": "Preferenze",
+        "preferences_desc": "Personalizza l'aspetto e il comportamento dell'applicazione.",
+        "language": "Lingua",
+        "language_desc": "Cambia la lingua dell'interfaccia.",
+        "select_language": "Scegli una lingua",
+        "french": "Français",
+        "english": "English",
+        "spanish": "Español",
+        "chinese": "中文",
+        "arabic": "العربية",
+        "italian": "Italiano"
+    }
+}

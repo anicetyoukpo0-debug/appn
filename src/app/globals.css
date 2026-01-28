@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 220 10% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 10% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 10% 25%;
+    --primary: 151 70% 45%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 151 20% 94%;
+    --secondary-foreground: 151 70% 35%;
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 9% 46%;
+    --accent: 151 20% 94%;
+    --accent-foreground: 151 70% 35%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 89%;
+    --input: 220 10% 40%;
+    --ring: 220 10% 40%;
+    --chart-1: 151 70% 45%;
+    --chart-2: 151 60% 65%;
+    --chart-3: 151 50% 75%;
+    --chart-4: 30 80% 55%;
+    --chart-5: 280 65% 60%;
+    --radius: 0.8rem;
+  }
+  .dark {
+    --background: 220 15% 10%;
+    --foreground: 210 40% 98%;
+    --card: 220 15% 13%;
+    --card-foreground: 210 40% 98%;
+    --popover: 220 15% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 151 70% 57%;
+    --primary-foreground: 220 20% 10%;
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 15% 20%;
+    --muted-foreground: 215 16% 57%;
+    --accent: 220 15% 20%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 15% 25%;
+    --input: 220 10% 40%;
+    --ring: 220 10% 40%;
+    --chart-1: 151 70% 57%;
+    --chart-2: 151 60% 70%;
+    --chart-3: 151 50% 80%;
+    --chart-4: 30 80% 55%;
+    --chart-5: 280 65% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  /* Dynamic scroll shadows for ScrollArea */
+  [data-radix-scroll-area-root]::before,
+  [data-radix-scroll-area-root]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 16px;
+    z-index: 10;
+    pointer-events: none;
+    transition: opacity 0.2s ease-in-out;
+    opacity: 0;
+  }
+
+  [data-radix-scroll-area-root]::before {
+    top: 0;
+    background: linear-gradient(to bottom, hsl(var(--background)), transparent);
+    box-shadow: 0 2px 4px -2px hsl(var(--foreground) / 0.05);
+  }
+
+  [data-radix-scroll-area-root]::after {
+    bottom: 0;
+    background: linear-gradient(to top, hsl(var(--background)), transparent);
+    box-shadow: 0 -2px 4px -2px hsl(var(--foreground) / 0.05);
+  }
+
+  /* Show top shadow when not at the top */
+  [data-radix-scroll-area-root][data-is-at-top="false"]::before {
+    opacity: 1;
+  }
+
+  /* Show bottom shadow when not at the bottom */
+  [data-radix-scroll-area-root][data-is-at-bottom="false"]::after {
+    opacity: 1;
+  }
+}
